@@ -1,0 +1,22 @@
+{
+  "kills": {
+    "relay": 35,
+    "consumer": 28
+  },
+  "drained": {
+    "outbox_unsent": 0,
+    "log_head": 10212,
+    "erp_offset": 10212,
+    "consumer_lag": 0,
+    "erp_applied": 10000
+  },
+  "elapsed_s": 25.1,
+  "events_produced": 10000,
+  "log_rows": 10000,
+  "log_distinct_events": 10000,
+  "erp_applied_events": 10000,
+  "erp_applied_not_from_outbox": 0,
+  "plm_edges": 9991,
+  "edges_mismatched_plm_vs_erp": 0,
+  "zero_loss": true
+}

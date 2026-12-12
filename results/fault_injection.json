@@ -1,0 +1,10 @@
+{
+  "fail_rate": 0.25,
+  "injected_failures": 16,
+  "successful_batches": 51,
+  "outbox_unsent": 0,
+  "log_head": 10000,
+  "erp_offset": 10000,
+  "consumer_lag": 0,
+  "erp_applied": 10000
+}
